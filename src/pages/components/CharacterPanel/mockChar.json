@@ -1,0 +1,14 @@
+{
+  "name": "Gort",
+  "image": "/assets/elf.jpg",
+  "race": "Elf",
+  "age": "201",
+  "profession": "Baker",
+  "stats": {
+    "CHA": 11,
+    "STR": 14,
+    "DEX": 10,
+    "WIS": 13,
+    "INT": 13
+  }
+}

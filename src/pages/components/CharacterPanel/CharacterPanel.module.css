@@ -1,0 +1,11 @@
+.characterPanel {
+  flex-shrink: 1;
+  margin: 5dvw;
+  padding: 2dvw;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.imageContainer img {
+  max-height: 200px;
+}

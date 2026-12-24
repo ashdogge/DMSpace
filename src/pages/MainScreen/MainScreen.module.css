@@ -8,4 +8,5 @@
   border: 1px solid;
   border-radius: var(--radius);
   border-color: var(--color-border);
+  justify-content: center;
 }

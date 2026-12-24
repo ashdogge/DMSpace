@@ -57,3 +57,8 @@ body {
 .text-center {
   text-align: center;
 }
+
+.header {
+  font-size: xx-large;
+  font-weight: bold;
+}
