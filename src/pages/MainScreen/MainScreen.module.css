@@ -1,0 +1,11 @@
+.screenContainer {
+  display: flex;
+  flex-grow: 1;
+  background-color: var(--color-surface);
+  min-height: 60dvh;
+  min-width: 60dvh;
+  margin: 4dvh;
+  border: 1px solid;
+  border-radius: var(--radius);
+  border-color: var(--color-border);
+}
