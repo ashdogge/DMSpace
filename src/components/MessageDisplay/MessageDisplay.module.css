@@ -1,0 +1,50 @@
+.messageDisplay {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 1;
+  gap: 12px;
+  margin: 5dvw;
+  padding: 2dvw;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  max-height: 75dvh;
+  overflow: scroll;
+}
+
+.imageContainer img {
+  max-height: 200px;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.playerMessage,
+.dmMessage {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 90%;
+  padding: 13px;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  overflow-wrap: anywhere;
+
+  > :first-child {
+    font-weight: 600;
+  }
+}
+
+.playerMessage {
+  align-self: flex-start;
+
+  > :first-child {
+    color: green;
+  }
+}
+
+.dmMessage {
+  align-self: flex-end;
+
+  > :first-child {
+    color: red;
+  }
+}
