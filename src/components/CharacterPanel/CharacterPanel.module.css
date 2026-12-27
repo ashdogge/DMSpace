@@ -1,6 +1,6 @@
 .characterPanel {
   flex-shrink: 1;
-  margin: 5dvw;
+  margin: 2dvw;
   padding: 2dvw;
   border: 2px solid var(--color-border);
   border-radius: var(--radius);

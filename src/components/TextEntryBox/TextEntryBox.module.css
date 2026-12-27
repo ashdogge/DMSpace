@@ -1,0 +1,11 @@
+.textEntryContainer {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 0.25dvw;
+}
+
+.textEntryBox {
+  width: 100%;
+  background-color: var(--color-input);
+}

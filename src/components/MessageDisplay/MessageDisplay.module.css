@@ -3,11 +3,10 @@
   flex-direction: column;
   flex-shrink: 1;
   gap: 12px;
-  margin: 5dvw;
-  padding: 2dvw;
+  padding: 1dvw;
   border: 2px solid var(--color-border);
   border-radius: var(--radius);
-  max-height: 75dvh;
+
   overflow: scroll;
 }
 

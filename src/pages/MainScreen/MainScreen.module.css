@@ -4,9 +4,18 @@
   background-color: var(--color-surface);
   min-height: 60dvh;
   min-width: 60dvh;
-  margin: 4dvh;
+  margin: 2dvw;
   border: 1px solid;
   border-radius: var(--radius);
   border-color: var(--color-border);
   justify-content: center;
+  max-height: 90dvh;
+}
+
+.chatContainer {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  justify-content: center;
+  margin: 2dvw;
 }
