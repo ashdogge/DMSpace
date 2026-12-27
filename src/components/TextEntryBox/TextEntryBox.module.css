@@ -8,4 +8,6 @@
 .textEntryBox {
   width: 100%;
   background-color: var(--color-input);
+  border-radius: var(--radius);
+  margin-right: 0.25dvw;
 }

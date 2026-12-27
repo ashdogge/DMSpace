@@ -1,0 +1,5 @@
+.genericButton {
+  background-color: var(--color-input);
+  border-radius: var(--radius);
+  color: var(--color-text);
+}
