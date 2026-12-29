@@ -1,19 +1,39 @@
 import styles from "./MessageDisplay.module.css";
 
 const MessageDisplay = ({ messages }) => {
-  // TODO: Replace messages with actual character data from API
+  const groupedMessages = messages.MESSAGES.reduce((groups, message) => {
+    const lastGroup = groups[groups.length - 1];
+
+    if (lastGroup && lastGroup.TYPE === message.TYPE) {
+      lastGroup.messages.push(message);
+    } else {
+      groups.push({
+        TYPE: message.TYPE,
+        CHARACTER: message.CHARACTER,
+        messages: [message],
+      });
+    }
+
+    return groups;
+  }, []);
 
   return (
     <div className={styles.messageDisplay}>
-      {messages.MESSAGES.map((message, index) => (
+      {groupedMessages.map((group, index) => (
         <div
           key={index}
           className={
-            message.TYPE === "PLAYER" ? styles.playerMessage : styles.dmMessage
+            group.TYPE === "PLAYER" ? styles.playerMessage : styles.dmMessage
           }
         >
-          <div>{message.CHARACTER}</div>
-          <div className={styles.text}>{message.MESSAGE}</div>
+          <div>{group.CHARACTER}</div>
+
+          {group.messages.map((message, messageIndex) => (
+            <div key={messageIndex} className={styles.messageRow}>
+              <span className={styles.timestamp}>{message.TIME}</span>
+              <div className={styles.text}>{message.MESSAGE}</div>
+            </div>
+          ))}
         </div>
       ))}
     </div>
