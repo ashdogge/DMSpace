@@ -1,8 +1,8 @@
 import styles from "./MessageDisplay.module.css";
-import mockMessages from "./mockMessages.json";
-const MessageDisplay = () => {
+
+const MessageDisplay = ({ messages }) => {
   // TODO: Replace messages with actual character data from API
-  const messages = mockMessages;
+
   return (
     <div className={styles.messageDisplay}>
       {messages.MESSAGES.map((message, index) => (
